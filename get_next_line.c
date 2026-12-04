@@ -89,11 +89,8 @@ char	*get_next_line(int fd)
 {
 	static t_list	*saved;
 	char			*line;
-	char			c;
 
 	if (fd < 0 || BUFFER_SIZE <= 0)
-		return (NULL);
-	if (read(fd, &c, 0) < 0)
 		return (NULL);
 	if (creat_list(&saved, fd) < 0)
 	{
